@@ -1,0 +1,10 @@
+#include "Shared.xcconfig"
+
+// Compiles the CarPlay scene stub and points Info.plist at the CarPlay scene manifest.
+// This does not grant com.apple.developer.carplay-video. Signing that key in before
+// Apple assigns it makes the provisioning profile invalid, so it stays commented out.
+// See docs/CARPLAY_ENTITLEMENT.md.
+INFOPLIST_FILE = CarPlayMacMirror/Info-CarPlay.plist
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = CARPLAY_VIDEO_SCENE CARPLAY_PLAYBACK_CONFIG
+
+// CODE_SIGN_ENTITLEMENTS = Config/CarPlay.entitlements
