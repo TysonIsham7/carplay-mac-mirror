@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+.swiftpm/
+.packages/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+.swift-version
+tesla/web/vendor/
+.gitleaks-report.json
